@@ -1,0 +1,2 @@
+export const __rspack_esm_id=1752;export const __rspack_esm_ids=[1752];export const __webpack_modules__={83979(t,e,o){o.d(e,{},{B:{fromAttribute:t=>"false"!==t||(console.warn('Using `value="false"` for a boolean attribute is not compliant with HTML standards (see https://html.spec.whatwg.org/#boolean-attributes). This behavior will not be supported in Atomic v4. To set a boolean attribute to false, omit the attribute instead.'),!1)}})}};
+//# sourceMappingURL=1752-f6ad7982.js.map

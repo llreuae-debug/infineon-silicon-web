@@ -1,0 +1,2 @@
+export const __rspack_esm_id=4735;export const __rspack_esm_ids=[4735];export const __webpack_modules__={86498(t,e,o){function _(t,e){return t.querySelector(c(e))}function c(t){return`atomic-layout-section[section="${t}"]`}o.d(e,{h:()=>c,r:()=>_})}};
+//# sourceMappingURL=4735-fb06cd04.js.map

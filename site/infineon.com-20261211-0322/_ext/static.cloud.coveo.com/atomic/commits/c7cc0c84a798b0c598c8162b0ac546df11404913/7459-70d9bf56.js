@@ -1,0 +1,2 @@
+export const __rspack_esm_id=7459;export const __rspack_esm_ids=[7459];export const __webpack_modules__={38606(r,t,e){e.d(t,{},{A:{fromAttribute:r=>{if(!r)return[];try{let t=JSON.parse(r);return Array.isArray(t)?t:[]}catch{return console.warn(`Failed to parse the array attribute value: ${r}. Ensure the value is a valid JSON array.`),[]}},toAttribute:r=>JSON.stringify(r)}})}};
+//# sourceMappingURL=7459-70d9bf56.js.map

@@ -1,0 +1,2 @@
+export const __rspack_esm_id=234;export const __rspack_esm_ids=[234];export const __webpack_modules__={46433(_,o,e){var t=e(29627);"u">typeof window&&new t.aU().attach(document.body);let s=(0,t.q6)(Symbol("bindings"));e.d(o,{},{i:s})}};
+//# sourceMappingURL=234-c12f9351.js.map

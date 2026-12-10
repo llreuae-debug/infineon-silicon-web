@@ -1,0 +1,61 @@
+/* ---------- Floating glass header ---------- */
+.page .mainnavigation{min-height:104px}
+.page .mainnavigation>header{position:fixed !important;top:16px;left:max(20px,calc((100vw - 1360px)/2));right:max(20px,calc((100vw - 1360px)/2));z-index:1030;width:auto;background:none !important;transition:top .4s var(--g-ease)}
+.page .g-scrolled,.page.g-scrolled .mainnavigation>header{top:10px}
+.page header .mainnavigation-component{position:relative !important;top:0 !important;border:0 !important;background:none !important;box-shadow:none !important;width:100%;height:auto}
+.page header .mainnavigation-component::before{content:"";position:absolute;inset:0;border-radius:26px;z-index:0;background:linear-gradient(180deg,rgba(255,255,255,.86),rgba(255,255,255,.66));border:1px solid rgba(255,255,255,.85);-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);box-shadow:0 1px 0 #fff inset,0 20px 50px -20px rgba(4,40,40,.4),0 2px 8px rgba(4,40,40,.07);transition:background .3s}
+.page.g-scrolled header .mainnavigation-component::before{background:rgba(255,255,255,.88)}
+.page header nav.navbar.infiNav{position:relative !important;top:0 !important;height:70px;min-height:70px;max-width:none !important;width:100%;margin:0;padding:0 10px 0 18px !important;background:none !important;box-shadow:none !important;border:0 !important}
+.page header #infiContainer{padding:0 !important;height:100%;background:none !important;position:static}
+.page header .mobilelogo-container{margin:0 !important;background:none !important;border:0 !important}
+.page header #infiLogo{transition:transform .4s var(--g-ease)}.page header #indiLogo:hover #infiLogo{transform:scale(1.05)}
+@media(min-width:992px){
+.page header .navbar-collapse,.page header .navbar-nav,.page header .nav-item{height:auto;align-items:center;background:none !important}
+.page header #navbarSupportedContent{display:flex !important;gap:10px}
+.page header #navItemList{gap:2px;margin:0 0 0 8px}
+.page header #navItemList>.nav-item{margin:0 !important;padding:0 !important;height:auto;border:0 !important}
+.page header .mainNavItem{display:block;padding:11px 14px !important;margin:0 !important;border-radius:var(--g-pill);font-size:15px !important;font-weight:400 !important;color:var(--g-text) !important;border:0 !important;line-height:1.2 !important;white-space:nowrap;transition:background .3s,color .3s}
+.page header .mainNavItem::after,.page header .mainNavItem::before{display:none !important}
+.page header .mainNavItem:hover,.page header .mainNavItem:is(.active,.selected,.show),.page header .nav-item.active>.mainNavItem{background:rgba(10,130,118,.12);color:var(--g-teal-d) !important}
+.page header .desktop-view-searchBox{flex:1;max-width:260px;margin:0 0 0 auto !important;height:44px;display:flex;align-items:center}
+.page header .search-component-box{width:100% !important}
+.page header .main-searchHeader-search{width:100%;height:44px;border-radius:var(--g-pill) !important;border:1px solid rgba(8,60,58,.14) !important;background:rgba(255,255,255,.55);padding:0 16px;display:flex;align-items:center;gap:10px;transition:box-shadow .3s,background .3s}
+.page header .main-searchHeader-search:focus-within{background:#fff;box-shadow:0 0 0 4px rgba(10,130,118,.16)}
+.page header .main-searchHeader-search .icon{position:static}
+.page header .main-searchHeader-search input{border:0 !important;background:none !important;outline:0 !important;box-shadow:none;width:100%;font-size:15px;color:var(--g-text);padding:0}
+.page header nav.stickRightNavItems{height:auto;background:none !important;margin:0 !important;padding:0 !important}
+.page header ul.stickRightNavItems{height:auto;margin:0;padding:0;gap:2px;display:flex;align-items:center}
+.page header .login-dropdown{margin:0;height:auto}
+.page header .desktopProfile{height:auto !important;padding-left:8px}
+}
+.page header .login-button{padding:0 !important;min-height:48px;gap:0;display:inline-flex;margin:0}
+.page header .login-button .login-button-span{padding:0 4px 0 22px;background:none !important;display:flex;align-items:center;height:48px}
+.page header .login-button .toggleCls{width:44px;height:48px;display:grid;place-items:center;background:none !important;border-left:1px solid rgba(255,255,255,.25)}
+.page header .login-text{font-size:15px;font-weight:700;white-space:nowrap}
+.page header .dropdown-menu,.page header .login-dropdown .dropdown-submenu,.page header .currency-dropdown,.page .share-dropdown-container .dropdown-menu{border-radius:20px !important;border:1px solid #fff !important;background:rgba(255,255,255,.96) !important;box-shadow:var(--g-sh-h) !important;padding:10px !important;overflow:hidden}
+.page header .dropdown-menu li a,.page header .dropdown-submenu .submenu{border-radius:12px;transition:background .25s}
+.page header .dropdown-menu li a:hover,.page header .dropdown-submenu .submenu:hover{background:rgba(10,130,118,.1) !important}
+.page header :is(.settings-icon,.currency-button,.cart-button,.searchicon-item){border-radius:50%;transition:background .25s}
+.page header :is(.currency-button,.cart-button):hover{background:rgba(10,130,118,.12)}
+/* mega menu */
+@media(min-width:992px){
+.page header .secondary-navigation-submenu{position:absolute !important;top:calc(100% + 10px) !important;left:0 !important;right:0;width:100% !important;max-height:calc(100vh - 120px);overflow:auto;overscroll-behavior:contain;border-radius:28px;background:rgba(250,253,253,.97) !important;border:1px solid #fff;box-shadow:0 50px 100px -30px rgba(4,40,40,.5),0 4px 16px rgba(4,40,40,.08);animation:g-menu .4s var(--g-ease);scrollbar-width:thin}
+@keyframes g-menu{from{opacity:0;transform:translateY(-10px)}}
+.page header .secondary-navigation-submenu :is(.ifx-fluid,.cmp-container,.productsubmenu-component,.firstCol,.secondColumn,.thirdColumn,.row){background:none !important;max-width:none}
+.page header .secondary-navigation-submenu .li_padding{border-radius:12px !important;clip-path:none !important;transition:background .25s,transform .3s var(--g-ease)}
+.page header .secondary-navigation-submenu .li_padding::after,.page header .secondary-navigation-submenu .li_padding::before{display:none}
+.page header .secondary-navigation-submenu .li_padding.hovered{background:linear-gradient(120deg,#07665c,#0a8276) !important}
+.page header .secondary-navigation-submenu .li_padding:not(.hovered):hover{background:rgba(10,130,118,.1) !important}
+.page header .close_submenu{border-radius:50% !important;border:1px solid rgba(10,130,118,.25) !important;background:#fff !important}
+.page header .close_submenu{position:absolute !important;top:18px !important;right:18px !important;left:auto !important}
+}
+@media(min-width:992px) and (max-width:1240px){.page header .mainNavItem{padding:10px 9px !important;font-size:14px !important}.page header .desktop-view-searchBox{max-width:150px}.page header .login-text{font-size:14px}.page header .login-button .login-button-span{padding-left:14px}}
+@media(max-width:991.98px){
+.page .mainnavigation{min-height:88px}
+.page .mainnavigation>header{left:12px;right:12px;top:10px}
+.page header nav.navbar.infiNav{height:auto;min-height:64px;padding:0 10px 0 14px !important}
+.page header .mainnavigation-component::before{border-radius:22px}
+.page header .mainnavigation-component:has(.navbar-collapse.show)::before,.page header:has(.secondary-navigation-submenu[style*="block"]) .mainnavigation-component::before{background:rgba(250,253,253,.98)}
+.page header #navbarSupportedContent{max-height:calc(100dvh - 90px);overflow:auto;background:none !important;box-shadow:none !important}
+.page header .secondary-navigation-submenu{border-radius:0 0 22px 22px;overflow:auto;max-height:calc(100dvh - 90px)}
+}

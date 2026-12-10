@@ -1,0 +1,61 @@
+This folder is a complete capture of a live website, saved to disk by the Site Mirror browser extension. Get it running on my machine, looking and behaving EXACTLY like the original: same layout, same fonts, same images, same animations, same interactions.
+
+WORK ON YOUR OWN. Do not stop to ask permission, confirm a plan, or check in. Keep going until the page runs with a clean console, then tell me the URL. If something genuinely cannot be fixed, fix everything else and list what is left at the end.
+
+Do not rebuild it, modernise it, change the framework, or tidy the code. Repair what is already here.
+
+STEP 1 - READ BEFORE YOU TOUCH ANYTHING
+List every folder and subfolder, recursively, all the way down. Do not skip one because its name looks like an internal detail. Then read in full:
+- README.txt: the source URL, the capture date, how many files were saved, how many assets failed.
+- _mirror/report.json: the most useful file here, and machine-readable. notDownloaded[] names every asset that failed WITH THE REASON. Also read capture.removedScripts, capture.blockedSheets, stylesheets.crossOriginLost and liveEntry.
+
+STEP 2 - KNOW WHAT YOU ARE LOOKING AT
+- live/index.html is the ORIGINAL document the server sent, scripts intact. START HERE. It is the only version that can animate.
+- index.html is that page as it rendered, with framework scripts removed. It looks right and is dead. Use it as a reference for how the finished page should look.
+- styles.css is every stylesheet flattened into one file: @font-face, @keyframes, media queries.
+- A route is a folder: /about is about/index.html, not about.html.
+- _ext/<hostname>/ holds files that came from other domains.
+- _mirror/restore.js reveals something useful: any element whose file could not be saved carries a data-mirror-src attribute holding its ORIGINAL address.
+- A ~q in a filename means the same file fetched with a different query string.
+- The JavaScript bundles are byte-for-byte as the site served them. They were deliberately NOT edited, because a bundler embeds base paths as literals its runtime compares against. Do not go rewriting paths inside them - with the single exception in 4b.
+- Everything else sits at the exact path it had on the live site.
+
+STEP 3 - SERVE IT, NEVER OPEN THE FILE DIRECTLY
+Run "python serve.py" in this folder. It finds a free port and prints the URL. (open-site.cmd on Windows, open-site.sh on macOS and Linux do the same.) Browsers block ES modules, fetch() and workers over file://, so double-clicking the HTML always looks broken.
+
+STEP 4 - THE REPAIR LOOP. THIS IS THE WORK.
+Load the page through the local server in a real browser. Collect EVERY console error and EVERY failed request. Fix each at its cause, reload, repeat until the console is clean and nothing fails. These are the causes you will actually meet:
+
+4a. BLOCKED BY AN INTEGRITY HASH.
+A <link> or <script> carrying integrity="sha384-..." tells the browser to refuse the file unless its bytes hash to exactly that. Localising URLs changes those bytes, so the hash is always stale. The browser says almost nothing - it just declines the file. A refused stylesheet looks like a broken static page; a refused chunk kills everything. Remove the integrity attribute and the crossorigin next to it. (Captures made with Site Mirror 1.0.5 and later already have these removed.)
+
+4b. A HARDCODED BASE URL INSIDE A BUNDLE.
+Minified code often holds one literal like this.path="https://cdn.example.com" or baseUrl:"https://assets.example.com" and builds every asset address from it at runtime. Those addresses never appear whole anywhere on disk, so nothing could have localised them. Search the bundles for the site's own hostnames and for every host that has a folder under _ext/. When you find such a literal, repoint THAT ONE STRING at the local copy - "https://cdn.example.com" becomes "/_ext/cdn.example.com". Change the literal and nothing else.
+
+4c. AN ASSET THAT WAS NEVER CAPTURED AT ALL.
+A capture records what the page actually requested while it was open. Anything that loads later - a 3D model when you scroll into a scene, a texture when that scene starts, a font weight used by one heading, an image behind a tab - was never requested, so there was nothing to save. report.json lists what failed; a 404 at runtime tells you the rest. Download those files from the live site (README.txt has the source URL) and save them under _ext/<host>/ at the SAME path the page asks for. Report how many you fetched.
+
+4d. A REFERENCE TO A FILE THAT IS HERE UNDER ANOTHER NAME.
+Look for the ~q twin in the same folder and correct the reference.
+
+4e. A CALL TO A LIVE API, ANALYTICS ENDPOINT OR SOCKET.
+It cannot work offline. Stub it so it resolves and the page carries on. Never delete the calling code - make the call succeed with plausible empty data.
+
+4f. A SERVICE WORKER THAT WILL NOT REGISTER.
+Disable only the registration, nothing else.
+
+STEP 5 - PROVE THE ANIMATIONS ACTUALLY RUN
+A screenshot is not proof that something moves. Exercise each of these and tell me its state: scroll-triggered reveals and parallax; hover states and custom cursors; canvas, WebGL and 3D scenes INCLUDING their models and textures; video and audio; menus, tabs, accordions, carousels, modals; theme and sound toggles; marquees, text scrambles, SVG path animation. If one does not run, find out why from the console instead of guessing.
+
+STEP 6 - COMPARE AGAINST THE REAL THING
+Open the source URL from README.txt beside your local copy at 1440, 768 and 390 pixels wide. Fix every difference you can fix locally.
+
+STEP 7 - FINISH THE JOB
+Leave the server running. Then tell me, in this order:
+1. The URL to open.
+2. Everything that works.
+3. Everything that does not, each with its reason.
+4. How many files you changed, and how many you downloaded.
+Do not tell me it is finished while the console still shows a single error.
+
+Only do this for a site I own or have permission to copy. What was captured stays subject to its owner's copyright.

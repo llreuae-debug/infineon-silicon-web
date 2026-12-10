@@ -1,0 +1,2 @@
+export const __rspack_esm_id=7119;export const __rspack_esm_ids=[7119];export const __webpack_modules__={80802(t,s,e){function i(t,s){let e={waitUntilFirstUpdate:!0,...s};return(s,i)=>{let{update:_}=s;s.update=function(s){if(s.has(t)){let _=s.get(t),a=this[t];_!==a&&(!e.waitUntilFirstUpdate||this.hasUpdated)&&this[i](_,a)}_.call(this,s)}}}e.d(s,{w:()=>i})}};
+//# sourceMappingURL=7119-836ce31e.js.map

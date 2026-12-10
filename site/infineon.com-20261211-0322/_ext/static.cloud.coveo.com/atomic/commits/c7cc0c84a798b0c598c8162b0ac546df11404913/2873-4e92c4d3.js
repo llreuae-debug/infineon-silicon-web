@@ -1,0 +1,2 @@
+export const __rspack_esm_id=2873;export const __rspack_esm_ids=[2873];export const __webpack_modules__={59872(r,e,n){var o=n(20930);function t(){return(r,e,n)=>{if(n?.value===void 0||"render"!==e)throw Error("@bindingGuard decorator can only be used on render method");let t=n.value;return n.value=function(){return this.bindings?t?.call(this):o.s6},n}}n.d(e,{B:()=>t})}};
+//# sourceMappingURL=2873-4e92c4d3.js.map

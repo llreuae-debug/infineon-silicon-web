@@ -1,0 +1,2 @@
+export const __rspack_esm_id=8853;export const __rspack_esm_ids=[8853];export const __webpack_modules__={85284(e,t,a){var o=a(20930);a.d(t,{},{r:e=>class extends e{async getUpdateComplete(){let e=await super.getUpdateComplete(),t=Array.from(this.querySelectorAll("*"));return this.shadowRoot?.querySelectorAll("*").forEach(e=>t.push(e)),await Promise.all(t.map(async e=>{e instanceof o.WF?e.error||await e.updateComplete:"componentOnReady"in e&&await e.componentOnReady()})),e}}})}};
+//# sourceMappingURL=8853-d347a5b3.js.map

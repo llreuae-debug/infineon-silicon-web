@@ -1,0 +1,32 @@
+
+
+<html>
+    <head>
+        <title>SAML Authentication Request</title>
+    </head>
+
+    <script type="text/javascript">
+        function Submit() {
+            document.forms[0].submit();
+
+        }
+
+        function addForceAUthHiddenField() {
+            var newdiv = document.createElement('div');
+            newdiv.innerHTML = "<input type='hidden' name='1' value='1'>";
+            document.getElementById(pnlTest).appendChild(newdiv);
+        }
+    </script>
+
+    <div id="pnlTest">
+	
+        <body id="body" onload="document.forms[0].submit();">
+            <form id="form1" method="post"  action="https://eu1-global-session.itf.csod.com/sp/auth8/csx/ubufwpzzkrzktsl">
+                <input type="hidden" name="SAMLRequest" value="PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz48QXV0aG5SZXF1ZXN0IHhtbG5zOnhzZD0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEiIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiIElEPSJfZWY1NDBlZjYtMzAzMC00YmExLWIzMTAtOGQ0MmMxMzg4OWRjIiBWZXJzaW9uPSIyLjAiIElzc3VlSW5zdGFudD0iMjAyNi0xMi0xMFQyMjoyMTozMy4wNTczMjM1WiIgRGVzdGluYXRpb249Imh0dHBzOi8vZXUxLWdsb2JhbC1zZXNzaW9uLml0Zi5jc29kLmNvbS9zcC9hdXRoOC9jc3gvdWJ1ZndwenprcnprdHNsIiBQcm90b2NvbEJpbmRpbmc9InVybjpvYXNpczpuYW1lczp0YzpTQU1MOjIuMDpiaW5kaW5nczpIVFRQLVBPU1QiIEFzc2VydGlvbkNvbnN1bWVyU2VydmljZVVSTD0iaHR0cHM6Ly9pbmZpbmVvbi1hY2FkZW15LmNzb2QuY29tL2dsb2JhbHNzby9nc3Nvc2FtbGRlZmF1bHQuYXNweD9vdWlkPTEyMjg0IiB4bWxucz0idXJuOm9hc2lzOm5hbWVzOnRjOlNBTUw6Mi4wOnByb3RvY29sIj48SXNzdWVyIHhtbG5zPSJ1cm46b2FzaXM6bmFtZXM6dGM6U0FNTDoyLjA6YXNzZXJ0aW9uIj5zcF9hdXRoOF9jc3hfdWJ1ZndwenprcnprdHNsPC9Jc3N1ZXI+PE5hbWVJRFBvbGljeSBGb3JtYXQ9InVybjpvYXNpczpuYW1lczp0YzpTQU1MOjEuMTpuYW1laWQtZm9ybWF0OnVuc3BlY2lmaWVkIiAvPjwvQXV0aG5SZXF1ZXN0Pg==" />
+                <input type="hidden" name="RelayState" value ="%2F" />
+                
+            </form>
+        </body>
+    
+</div>
+</html>

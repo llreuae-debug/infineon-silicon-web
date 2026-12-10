@@ -1,0 +1,24 @@
+/* ---------- Footer ---------- */
+.page .footerstandard{margin-top:clamp(50px,6vw,96px)}
+.homepage .footerstandard{margin-top:0}
+.page footer.footer-container{position:relative;isolation:isolate;overflow:hidden;padding:clamp(56px,7vw,104px) 0 34px !important;margin:0 !important;border-radius:48px 48px 0 0;color:#fff;background:radial-gradient(44% 80% at 92% 0,rgba(38,110,210,.45),transparent 70%),radial-gradient(50% 80% at 6% 100%,rgba(16,160,140,.5),transparent 70%),linear-gradient(160deg,#062b2b,#031416) !important}
+.page footer.footer-container::before{content:"";position:absolute;left:50%;top:0;width:min(900px,80%);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(95,227,203,.9),transparent)}
+.page footer .ifx-fixed{max-width:1288px;padding:0 20px}
+.page footer .info-container{padding:0 0 34px !important;margin:0 !important;height:auto !important}
+.page footer nav.nav-list{gap:clamp(24px,4vw,56px);height:auto !important;padding:0 !important}
+.page footer :is(a,span,h2,h3,h4,h5,p,button){color:#fff}
+.page footer :is(h2,h3,h4,h5,.heading,.title,.nav-title){font-size:13px !important;letter-spacing:.1em !important;font-weight:700 !important;color:var(--g-mint) !important}
+@media(min-width:992px){.page footer nav.nav-list{padding:clamp(28px,3.4vw,52px) !important;border-radius:34px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);box-shadow:0 1px 0 rgba(255,255,255,.16) inset;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}}
+.page footer nav.nav-list a{display:inline-block;transition:transform .3s var(--g-ease),color .3s;text-decoration:none !important}
+.page footer nav.nav-list li a:hover{transform:translateX(5px);color:var(--g-mint) !important}
+.page footer .social-container{margin:0 !important;padding-top:20px;align-items:center}
+.page footer .social-container>*{padding:0}
+.page footer .link-left{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0}
+.page footer .link-left :is(a,span){font-size:14px;opacity:.92}
+.page footer .link-right{display:flex;justify-content:flex-end;gap:10px}
+.page footer .link-right a{width:46px;height:46px;border-radius:50%;display:grid !important;place-items:center;margin:0 !important;padding:0 !important;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);text-decoration:none;transition:transform .35s var(--g-ease),background .35s}
+.page footer .link-right a:hover{transform:translateY(-4px);background:rgba(255,255,255,.22)}
+@media(max-width:991px){.page footer.footer-container{border-radius:34px 34px 0 0}.page footer .link-right{justify-content:flex-start;margin-top:18px;flex-wrap:wrap}}
+/* ---------- Cookie dialog & assistant ---------- */
+#onetrust-consent-sdk :is(#onetrust-banner-sdk,#onetrust-pc-sdk){border-radius:32px !important;border:1px solid #fff !important;background:rgba(255,255,255,.94) !important;box-shadow:0 60px 120px -30px rgba(0,30,30,.6) !important;overflow:hidden auto}
+#onetrust-consent-sdk .onetrust-pc-dark-filter{background:rgba(3,24,24,.5) !important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}

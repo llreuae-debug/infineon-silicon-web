@@ -1,0 +1,1 @@
+import*as c from"/bueno/commits/c7cc0c84a798b0c598c8162b0ac546df11404913/bueno.esm.js";export const __rspack_esm_id=9470;export const __rspack_esm_ids=[9470];export const __webpack_modules__={15229(s){s.exports=c}};

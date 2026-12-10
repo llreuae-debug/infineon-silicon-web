@@ -1,0 +1,4 @@
+export const __rspack_esm_id=3209;export const __rspack_esm_ids=[3209];export const __webpack_modules__={83157(t,e,r){r(99132);var s=r(20930),c=r(45928),i=r(84289);r.d(e,{},{r:t=>{let{props:e}=t,{i18n:r,disabled:a,onClick:o}=e;return(0,s.qy)`<div part="submit-button-wrapper" class="mr-2 flex items-center justify-center py-2">
+    ${(0,i.v)({props:{style:"text-primary",class:"flex h-8 w-8 shrink-0 items-center justify-center rounded-full",part:"submit-button",ariaLabel:r.t("search"),onClick:()=>{o?.()},disabled:a}})((0,s.qy)`<atomic-icon part="submit-icon" icon=${c} class="h-4 w-4"></atomic-icon>`)}
+  </div>`}})}};
+//# sourceMappingURL=3209-8766261a.js.map

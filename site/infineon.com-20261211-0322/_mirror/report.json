@@ -1,0 +1,2013 @@
+{
+ "source": "https://www.infineon.com/",
+ "title": "Semiconductor & System Solutions | Infineon Technologies",
+ "exportedAt": "2026-12-10T22:22:08.011Z",
+ "viewport": {
+  "dpr": 2,
+  "height": 954,
+  "width": 1218
+ },
+ "fileCount": 1243,
+ "totalBytes": 1680180685,
+ "localized": 26664,
+ "failures": 293,
+ "capture": {
+  "blockedSheets": 0,
+  "canvases": 0,
+  "inlineStylesFolded": 3,
+  "removedLinks": 27,
+  "removedScripts": 16,
+  "shadowRoots": 6,
+  "sheets": 17,
+  "urls": 2058
+ },
+ "canvasFramesRecovered": 0,
+ "stylesheets": {
+  "total": 17,
+  "crossOriginRecovered": 0,
+  "crossOriginLost": 0
+ },
+ "repair": {
+  "deadBlobs": 0,
+  "rootRewrites": 1067,
+  "decodedNames": 0
+ },
+ "liveEntry": true,
+ "trackersSkipped": 33,
+ "notDownloaded": [
+  {
+   "url": "https://www.infineon.com/etc.clientlibs/ifx/components/product/productcarousel/clientlibs.min.ACSHASHd41d8cd98f00b204e9800998ecf8427e.css",
+   "why": "empty response"
+  },
+  {
+   "url": "https://h04tg9dcg03wg9jqg0ztsmzxgy.c360a.salesforce.com/web/v2/authentication",
+   "why": "HTTP 405"
+  },
+  {
+   "url": "https://mboxedge37.tt.omtrdc.net/rest/v1/delivery?client=infineontechnologies&sessionId=d62ba4cd6ebe40a8b1a10c77c23150c4&version=2.11.4",
+   "why": "HTTP 405"
+  },
+  {
+   "url": "https://pixels.spotify.com/v1/ingest",
+   "why": "HTTP 405"
+  },
+  {
+   "url": "https://tapi.infineon.com/",
+   "why": "HTTP 400"
+  },
+  {
+   "url": "https://s7g10.scene7.com/",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://assets.infineon.com/",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/darlington",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://www.infineon.com/application/poe-audio-amplifier-unit-solutions",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://www.infineon.com/application/portable-speaker-system-solutions",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://www.infineon.com/application/servo-drives",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://www.infineon.com/application/general-purpose-drives",
+   "why": "HTTP 404"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-embedded-sw/autosar",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-microcontroller-kits",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-microcontroller-kits/aurix-low-cost-and-arduino-kits",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-microcontroller-kits/aurix-tc3xx-tft-boards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-microcontroller-kits/aurix-tc2xx-triboards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-microcontroller-kits/aurix-tc3xx-triboards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-microcontroller-kits/aurix-xilinx-fpga-link",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/drive-core",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/drive-core/traveo-t2g-drive-core",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/drive-core/aurix-drive-core",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/drive-core/psoc-automotive-drive-core",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/imotion-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/imotion-software-tools/imotion-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/imotion-software-tools/imotion-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/imotion-software-tools/mce-motion-control-engine",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/motix-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/motix-software-tools/motix-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/motix-software-tools/motix-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/optiga-software-tools/optiga-tpm",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/optiga-software-tools/optiga-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/optiga-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/optiga-software-tools/optiga-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/psoc-software-tools/psoc-embedded-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/optiga-software-tools/optiga-tpm-and-trust-certificates",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/psoc-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/psoc-software-tools/psoc-development-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/traveo-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/traveo-software-tools/traveo-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/traveo-software-tools/traveo-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/traveo-software-tools/traveo-software/traveo-t2g-autosar-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/traveo-software-tools/traveo-software/graphics",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xensiv-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xensiv-software-tools/xensiv-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xensiv-software-tools/xensiv-evaluation-boards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xensiv-software-tools/xensiv-evaluation-boards/infineon-xensiv-evaluation-boards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xensiv-software-tools/xensiv-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xmc-software-tools/dave",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xmc-software-tools/xmc-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xmc-software-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/platforms/xmc-software-tools/xmc-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/simulation-modeling/iposim-infineon-power-simulation-tool-plecs",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/simulation-modeling/iposim-infineon-power-simulation-tool-plecs/iposim-lifetime-estimation-service",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/capsense-controllers-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/memories-for-embedded-systems-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/psoc-1-code-examples-for-psoc-designer",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/psoc-3-code-examples-for-psoc-creator",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/psoc-3-4-5-code-examples-for-psoc-creator",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/psoc-6-code-examples-for-psoc-creator",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/psoc-4-code-examples-for-psoc-creator",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/usb-controllers-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/usb-controllers-code-examples/usb-full-speed-and-low-speed-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/psoc-63-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/usb-controllers-code-examples/usb-hi-speed-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/code-examples/usb-controllers-code-examples/usb-super-speed-code-examples",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ai-hub",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-audio-enhancement",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ready-models",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-model-converter",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ready-models/deepcraft-ready-model-for-baby-cry-detection",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ready-models/deepcraft-ready-model-for-gesture-classification",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ready-models/deepcraft-ready-model-for-cough-detection",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ready-models/deepcraft-ready-model-for-snore-detection",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-studio",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-ready-models/deepcraft-ready-model-for-siren-detection",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/deepcraft-edge-ai-solutions/deepcraft-voice-assistant",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/airoc-wi-fi-bluetooth-ez-serial-module-firmware-platform",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/emwin-graphics-library-and-gui-for-psoc",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/airoc-wi-fi-bluetooth-linux-and-android-drivers",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/complex-device-driver-bms",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/complex-device-driver-bms/tle9012dqu-cdd",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/complex-device-driver-bms/tle9018dqk-cdd",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/psoc-6-peripheral-driver-library-pdl-for-psoc-creator",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/usb-controllers-ez-usb-gx3-software-and-drivers",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss/cypress-programmer-foss-packages",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss/infineon-crypto-library-foss-packages",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss/infineon-secured-nfc-tag-ide-foss-packages",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss/psoc-creator-foss-packages",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss/modustoolbox-foss-packages",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/software-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/free-and-open-source-software-foss/psoc-programmer-foss-packages",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/software-archive/peripheral-driver-library-pdl-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/software-archive/wi-fi-bluetooth-driver-for-linux-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/capsense-controllers-configuration-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/dc-dc-integrated-pol-voltage-regulators-configuration-tool-powir",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/fm-plus-configuration-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/fmx-cofiguration-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/usb-ez-usb-sx3-configuration-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/usb-ez-pd-configuration-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/tranceiver-ic-configuration-tool",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/usb-ez-pd--dock-configuration-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/usb-ez-usb-hx3c-blaster-plus-configuration-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/usb-uart-config-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/configuration/xensiv-tire-pressure-sensor-programming",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/programming-testing",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/programming-testing/fmc-flash-usb-programmer",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/programming-testing/16lx-flash-usb-programmer",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/programming-testing/16fx-flash-mcu-programmer",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/programming-testing/psoc-programming-solutions",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/programming-testing/traveo-ii-auto-flash-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/ez-pd-ccgx-dock-software-development-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/softune-ide-language-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/realos-real-time-operating-system",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/softune-workbench",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/tool-lineup-for-f2mc-16-family-softune-v3",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/tool-lineup-for-fr-family-softune-v6",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/windows-10-operation-of-released-softune-product",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/virtual-starter-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/windows-7-operation-of-released-softune-product",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/tool-lineup-for-f2mc-8fx-family-softune-v3",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/fmx-softune-ide/windows-8-operation-of-released-softune-product",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/Infineon-gui-designer",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-and-friends",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-for-security",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-machine-learning",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-for-connectivity",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-motor-control",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-offline-installation",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-programming-tools",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-power-conversion",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/modustoolbox-software/modustoolbox-for-ai",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/psoc-software",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/psoc-software/psoc-3-5-components",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/psoc-software/psoc-4-components",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/psoc-software/psoc-creator",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/psoc-software/psoc-6-components",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/rust",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/radar-development-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/ez-pd-ccgx-power-software-development-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/ez-pd-host-software-development-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/suiteusb-3-4-usb-development-tools-for-visual-studio",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/wireless-connectivity-bluetooth-mesh-helper-applications",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/ez-usb-hx3pd-configuration-utility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/usb-serial-software-development-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/dave",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/ez-usb-fx3-software-development-kit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/dave/dave-bench-and-dave-drive-legacy",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/sdk/dave/dave-version-2-legacy",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/cysmart-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/cypress-programmer-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/modustoolbox-software-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/ez-pd-ccgx-power-software-development-kit-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/psoc-creator-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/usb-ez-pd-configuration-utility-archives",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/psoc-programmer-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/usb-ez-pd-host-sdk-archives",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/usb-ez-usb-fx3-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/psoc-designer-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/usb-ez-usb-hx3pd-configuration-utility-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/wiced-smart-sdk-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/tools-archive/wiced-studio-archive",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/infineon-developer-center-idc-launcher",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/infineon-register-viewer",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/fmx-pin-and-code-wizard",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/timing-solutions",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/timing-solutions/clockwizard-2-1",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/wireless-connectivity",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/wireless-connectivity/airoc-bluetooth-test-and-debug-tool",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/wireless-connectivity/airoc-bluetooth-connect-app-mobile-app",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/wireless-connectivity/airoc-bluetooth-le-beacon-pc",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/wireless-connectivity/cysmart-bluetooth-le-test-and-debug-tool",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/development-tools/utilities/timing-solutions/cyberclocks-r3-21-00",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/partners",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/partners/partner-ecosystems",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/support",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/partners/startups",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/support/faqs",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/partners/silicon-valley-innovation-center",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/contact-us",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/training",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/events?eventfilters=%5B%7B%22eventFilterType%22%3A%22EventCategory%22%2C%22filterType%22%3A%5B%22Webinars%22%5D%2C%22typeOfEvent%22%3A%22Upcoming%22%7D%5D&page=1",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/training/training-hub",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/press-release/2026/infpr202611-035",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/press-release/2026/infpr202611-032",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/press-release/2026/infpr202611-029",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/press-release/2026/infpr202611-025",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/press",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/company/our-divisions",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/company",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/company/leadership-team",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights/electromobility",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/company/sustainability",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights/smart-living",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights/software-defined-vehicle",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights/robotics",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights/ai",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/events",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/industry-insights/power-infrastructure",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/event/oktobertech",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/event/techfor",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/press/press-releases",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/press/technology-news",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/press/press-kits",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/press/media-pool",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/events?eventfilters=%5B%7B%22eventFilterType%22%3A%22EventCategory%22%2C%22filterType%22%3A%5B%22Press%22%5D%2C%22typeOfEvent%22%3A%22Upcoming%22%7D%5D&page=1",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/press/contacts",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/annual-general-meeting",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/news",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/infineon-at-a-glance",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/events?eventfilters=%5B%7B%22eventFilterType%22%3A%22EventCategory%22%2C%22filterType%22%3A%5B%22Investor%22%5D%2C%22typeOfEvent%22%3A%22Upcoming%22%7D%5D&page=1",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/reports-presentations/financial-results",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/infineon-share",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/fixed-income/rating",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/corporate-governance",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/investor/contacts",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers/teams",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers/our-locations",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers/diversity-inclusion",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers/students-graduates",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/about/events?eventfilters=%5B%7B%22eventFilterType%22%3A%22EventCategoryDropdown%22%2C%22filterType%22%3A%5B%22High+school+students%22%2C%22Professionals%22%2C%22University+students+%22%5D%2C%22typeOfEvent%22%3A%22Upcoming%22%7D%5D",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers/how-to-apply",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/careers/hr-contacts",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/certifications-and-standards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/certifications-and-standards/anti-counterfeit",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/certifications-and-standards/high-reliability-quality",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/certifications-and-standards/product-longevity-program",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/product-information-finder",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/product-information-finder/country-of-origin-diffusion-assembly",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/product-information-finder/sustainability-material-search",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/product-information-finder/product-package-search",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/product-information-finder/quality-fit-report-and-packaging-finder",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/case-management",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/change-management",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/product-change-notification",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/failure-analysis",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/qualification-reliability",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/supplier-product-change-notification",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-management/supplier-quality-management",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture/quality-excellence",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture/continuous-improvement",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture/quality-knowledge",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture/quality-manual",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture/quality-policy",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/quality-and-sustainability-culture/quality-product-lifecycle",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/security/psirt",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/security",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/security/security-standards",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/quality/security/security-standards/eu-cra",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/dam/infineon/row/public/documents/corporate/investors/annual-reports/2026/2026-annual-report-v01-00-en.pdf?intc=202611_glob_en_cp.b.strategycomms&type=stagebannerreferral&intcid=intc0169070001&aid=ai016907",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/psocdeveloper/discover?intc=202610_glob_en_es.t.psoc&type=stagebannerreferral&intcid=intc0163230001&aid=ai016323.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/evaluation-board/REF-LEDP-INT-PRGB",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TT590N18KOF-TIM",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE50463IC-LR",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE50463IC-PW2-100",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE50463IC-PW2-50",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE5045IC-R100",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE50463IC-1-LR",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE50463IC-1-PW2-50",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/search/product-finder.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/part/TLE50463IC-1-PW2-100",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/event/webinar/2026/why-coolsic-jfet-is-the-heart-of-modern-sscbs.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/0&resMode=sharp2&op_usm=1.75",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/0.3",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/2",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/event/2027/ces-2027.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/0",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/event/techfor/dld-munich.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/event/pcim.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/about/industry-insights.html",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/myinfineon-benefits",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/content/ifx/en/login.login.en.json?originURL=/content/ifx/en/login/dashboard.html&action=rg_rg",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/login/dashboard/profile",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/legal/usage-terms",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/legal/imprint",
+   "why": "HTTP 403"
+  },
+  {
+   "url": "https://www.infineon.com/legal/privacy-policy",
+   "why": "HTTP 403"
+  }
+ ],
+ "skippedAssets": [
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg3pa-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg7x-consumer-usb-c-power-delivery-dc-dc-controller-products",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-ccg7x-consumer-usb-c-power-delivery-dc-dc-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag1-power-adapter-generation-1",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ezpd-pag1s-secondaryside-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-pag1-power-adapter-generation-1",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-ccg3-usb-c-pd-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-pag2-power-adapter-generation-2",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag1-power-adapter-generation-1/ez-pd-pag1s-secondary-side-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg3pa-nfet-usb-c-pd-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-pag2p-primary-side-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag1-power-adapter-generation-1/ez-pd-pag1p-primary-side-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ezpd-pag1p-primaryside-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag2-power-adapter-generation-2",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag2-power-adapter-generation-2/ez-pd-pag2p-primary-side-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-pag2s-secondary-side-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-pag2-pd-controller-products",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag2-power-adapter-generation-2/ez-pd-pag2s-secondary-side-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-ac-dc-and-dc-dc-charging-solutions/ez-pd-pag2-pd-usb-c-pd-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg2-usb-c-port-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg4-two-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg4-two-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg2-usb-c-port-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg3pa-automotive-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg5-ccg5c-dual-single-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg6-one-port-usb-c-pd-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg6df-ccg6sf-dual-single-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg6-one-port-usb-c-pd-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg3pa-automotive-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-acg1f-one-port-usb-c-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg7d-automotive-dual-port-usb-c-pd-plus-dc-dc-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg7d-automotive-dual-port-usb-c-pd-plus-dc-dc-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg5-ccg5c-dual-single-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg7s-automotive-single-port-usb-c-pd-plus-dc-dc-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg8-dual-single-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-acg1f-one-port-usb-c-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-cmg1-usb-c-emca-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg8-dual-single-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-cmg1-usb-c-emca-controller",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg6_cfp-and-ez-pd-ccg8cfp-dual-single-port-usb-c-pd-products",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-ccg6-cfp-ccg8-cfp",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg6df-ccg6sf-dual-single-port-usb-c-pd",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/universal-serial-bus/usb-c-power-delivery-controllers/ez-pd-cmg2-usb-c-emca-controller-with-epr",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-bluetooth-le-bluetooth-multiprotocol/airoc-bluetooth-le",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-ccg7s-automotive-single-port-usb-c-pd-plus-dc-dc-controlle",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-bluetooth-le-bluetooth-multiprotocol/airoc-bluetooth-modules",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/airoc-bluetooth-le-bluetooth-classic",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/airoc-bluetooth-modules",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/airoc-bluetooth-le",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-bluetooth-le-bluetooth-multiprotocol",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/ez-pd-cmg2-usb-c-emca-controller-with-epr",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/wifi-4-80211n",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/wifi-5-80211ac",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-wi-fi-plus-bluetooth-combos/wi-fi-4",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-wi-fi-plus-bluetooth-combos",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-wi-fi-plus-bluetooth-combos/wi-fi-7",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-bluetooth-le-bluetooth-multiprotocol/airoc-bluetooth-le-bluetooth",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-uwb",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/airoc-wifi-bluetooth-combos1",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-uwb/airoc-automotive-ultra-wide-band-solutions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-wi-fi-plus-bluetooth-combos/wi-fi-5-802-11ac",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-uwb/airoc-consumer-industrial-ultra-wide-band-solutions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/wifi-66e-80211ax",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/products/wireless-connectivity/airoc-wi-fi-plus-bluetooth-combos/wi-fi-6-6e",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-table/airoc-consumer-industrial-ultra-wide-band-products",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/cross-reference-search.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/finder",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/discontinued-search.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/eccn-hts-finder.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/silicon-carbide-sic",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/material-search.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/xt",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/silicon-mosfet-technologies",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/gallium-nitride-gan",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/software-defined-vehicle",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/document-finder.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/ai",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/product-finder.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/wide-bandgap-semiconductors-sic-gan",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/package-technology",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/automotive-cybersecurity",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/search/sample-finder.html",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/opn",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/documentation-hub",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/post-quantum-cryptography",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m0-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/contact-us/where-to-buy/online-sampling",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m4-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m3-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m7-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/product-longevity-program",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/most-dependable-automotive-platform",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m55-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/quality/certifications-and-standards/functional-safety-iso26262",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/contact-us/where-to-buy",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/ai/edge-ai",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m23-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/motor-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/power-conversion",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/connectivity",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/partners/partner-ecosystems/aerospace-defense-memory",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/partners/partner-ecosystems/chipset-partners",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/human-machine-interface",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/partners/partner-ecosystems/flash-memory-programmer",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/getting-started-with-semper",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/design-resources/embedded-software/device-driver-libraries/memory-solutions-hub",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/technology/arm-cortex-m33-mcu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/security",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/partners/partner-ecosystems/xspi-ecosystem-support",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/radhard-high-reliability-memories-nomenclature",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/aerospace-and-defense",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/memory-supercycle",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/edge-computing",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/machine-learning-edge-ai",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/product-longevity-program/memories",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/communications",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/smart-home-building/pc-accessories",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/consumer-electronics",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/radhard-high-reliability-memories-datapacks",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/rh-memories-radiation-testing-reports",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/smart-tv",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/drones",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/ai-data-center",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/product-information/memories-applications-beyond-automotive",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/industrial/photovoltaic",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/industrial/asset-tracking",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/smart-conference-system",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/electric-forklifts",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/industrial",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/industrial-power-supplies",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/consumer-electronics/ar-smart-glasses",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/industrial-robots",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/consumer-electronics/adapters-chargers",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/industrial/wind",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/security-solutions/security-for-iot",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive/light-electric-vehicles",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/security-solutions/authentication-and-brand-protection",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/traction",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/battery-formation",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/hydrogen-electrolyzer",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions/power-conversion/ac-dc-power-conversion/uninterruptible-power-supply-ups",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/security-solutions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/smart-home-building",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/high-reliability-motor-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/solutions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/space-satellite-payload-solutions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/industrial/power-tools",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/battery-powered",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/aerospace-and-defense/space-applications",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/ai-data-center/data-center-power-solutions/data-center-power-distribution",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/esim-applications",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/high-reliability-vehicle-electrification",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/security-solutions/mobile-security",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/ai-data-center/data-center-power-solutions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/power-system-reliability-modeling",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/ai-accelerator-cards",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/ai-data-center/data-center-power-solutions/server-rack-power-management",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/aerospace-and-defense/defense-applications",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/amd-cpu-voltage-regulator-ics",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/network-switches-for-ai-server-racks",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/ibc",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/intel-cpu-voltage-regulator-ics",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/server-psu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/satellite-bus-solutions-for-spacecraft-systems",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/ampere-cpu-voltage-regulator-ics",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/server-bbu",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/server-power-path-protection",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-77-ghz-radar",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/smartnic-cards",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-camera",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive/adas-autonomous-driving/in-cabin-monitoring",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-domain-controller-adas-autonomous-driving",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-48v-auxiliary-motor-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-e-mirror",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-seat-comfort",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive/adas-autonomous-driving",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-seat-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive/led-lighting",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-windshield-wiper-system",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-animated-led",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-led-front-single-light-functions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-smart-window-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive/body-electronics",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-smart-power-closure",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-12v-auxiliary-motor-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-door-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-led-rear-single-light-functions",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-roof-control",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-full-led-headlight",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-led-drivers-light-electric-vehicles",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-led-pixel-lights",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-static-interior-ambient-LED-light",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-power-distribution",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-car-access",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/applications/automotive/zonal-architecture",
+   "why": "archive size limit reached"
+  },
+  {
+   "url": "https://www.infineon.com/application/automotive-electro-mechanical-braking",
+   "why": "archive size limit reached"
+  }
+ ]
+}

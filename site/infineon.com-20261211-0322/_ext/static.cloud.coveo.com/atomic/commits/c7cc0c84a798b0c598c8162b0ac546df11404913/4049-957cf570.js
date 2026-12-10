@@ -1,0 +1,1 @@
+export const __rspack_esm_id=4049;export const __rspack_esm_ids=[4049];export const __webpack_modules__={9048(o){o.exports='<svg fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"  viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><circle cx="8" cy="8" r="7.5"/><path d="m8.5 4.5v4"/><path d="m10.3066 10.1387-1.80932-1.5768"/></svg>'}};
