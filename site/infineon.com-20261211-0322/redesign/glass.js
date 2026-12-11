@@ -149,6 +149,45 @@
     bar.appendChild(nav);
   }
 
-  function boot() { [header, earlyFailures, videoTags, tabs, showMore, packageSearch, jumpNav, reveal].forEach(function (f) { try { f(); } catch (err) { console.warn('glass:', f.name, err); } }); }
+  /* Links whose real target was only ever filled in by scripts that were not captured. */
+  function restoreLinks() {
+    $$('a[data-attr-href]:not([href]),a[data-href]:not([href])').forEach(function (a) {
+      a.href = a.dataset.attrHref || a.dataset.href;
+      a.target = '_blank'; a.rel = 'noopener';
+    });
+    /* Addresses of Infineon's internal authoring system, which nobody outside can open. */
+    $$('a[href^="http://content/"]').forEach(function (a) {
+      var part = /\/part\.([^/]+)\.html$/.exec(a.getAttribute('href'));
+      if (part) a.href = 'https://www.infineon.com/part/' + part[1];
+    });
+    $$('a[href*="//newweb-author.infineon.com/"][href$="/benefits.html"]').forEach(function (a) { a.href = 'https://www.infineon.com/benefits'; });
+    $$('a[href^="https://www.newweb.infineon.com/"]').forEach(function (a) { a.href = 'https://www.infineon.com/myinfineon-benefits'; });
+  }
+
+  /* Share menu: the captured addresses are relative, which no social site accepts. */
+  function share() {
+    var page = location.origin + location.pathname, url = encodeURIComponent(page), title = encodeURIComponent(document.title);
+    var set = function (id, href) { $$('[id="' + id + '"]').forEach(function (a) { a.href = href; a.rel = 'nofollow noopener'; }); };
+    set('facebooklinkShare', 'https://www.facebook.com/sharer/sharer.php?u=' + url);
+    set('linkedinlinkShare', 'https://www.linkedin.com/sharing/share-offsite/?url=' + url);
+    $$('#emaillinkShare').forEach(function (a) { a.href = 'mailto:?subject=' + title + '&body=' + url; a.target = '_self'; });
+    $$('#getCurrentURL').forEach(function (a) {
+      var label = a.lastChild;
+      var copy = function (e) {
+        e.preventDefault();
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(page).then(function () {
+          if (!label || label.nodeType !== 3) return;
+          var was = label.data; label.data = was + ' ✓';
+          setTimeout(function () { label.data = was; }, 1600);
+        }, function (err) { console.warn('glass: copy', err); });
+      };
+      a.setAttribute('role', 'button'); a.tabIndex = 0; a.style.cursor = 'pointer';
+      a.addEventListener('click', copy);
+      a.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') copy(e); });
+    });
+  }
+
+  function boot() { [restoreLinks, share, header, earlyFailures, videoTags, tabs, showMore, packageSearch, jumpNav, reveal].forEach(function (f) { try { f(); } catch (err) { console.warn('glass:', f.name, err); } }); }
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', boot) : boot();
 })();

@@ -84,12 +84,14 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         more. Only real page visits are forwarded; scripts, images and API
         calls still get an honest 404.
         """
-        route = urllib.parse.urlsplit(self.path).path
+        parts = urllib.parse.urlsplit(self.path)
+        route = parts.path
         visiting = self.headers.get("Sec-Fetch-Dest") == "document"
         if visiting and route.startswith("/") and not route.startswith(("//", "/_ext/")):
-            if not os.path.exists(self.translate_path(self.path)):
+            target = self.translate_path(self.path)
+            if not (os.path.isfile(target) or os.path.isfile(os.path.join(target, "index.html"))):
                 self.send_response(302)
-                self.send_header("Location", "https://www.infineon.com" + route)
+                self.send_header("Location", "https://www.infineon.com" + route.rstrip("/") + ("?" + parts.query if parts.query else ""))
                 self.send_header("Content-Length", "0")
                 self.end_headers()
                 return
