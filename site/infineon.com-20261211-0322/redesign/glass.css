@@ -1691,14 +1691,14 @@ body.page::before{
 .page footer .social-container{
   margin:0 !important;
   padding:24px 4px 0 !important;
-  display:flex;
-  flex-wrap:wrap;
+  display:flex !important;
+  flex-wrap:nowrap;
   align-items:center;
   justify-content:space-between;
-  gap:20px;
+  gap:24px;
 }
-.page footer .social-container>*{padding:0}
-.page footer .link-left{display:flex;flex-wrap:wrap;align-items:center}
+.page footer .social-container>*{padding:0 !important;width:auto !important;max-width:none !important}
+.page footer .link-left{display:flex;flex:1 1 auto;min-width:0;flex-wrap:wrap;align-items:center}
 .page footer .link-left nav>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0}
 .page footer .link-left ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center}
 .page footer .link-left li{display:inline-flex;align-items:center}
@@ -1718,7 +1718,7 @@ body.page::before{
 }
 
 /* ---------- Professional 3D Circular Social Buttons ---------- */
-.page footer .link-right{display:flex;justify-content:flex-end}
+.page footer .link-right{display:flex;flex:0 0 auto;justify-content:flex-end}
 .page footer .link-right ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:12px}
 .page footer .link-right li{margin:0;padding:0}
 .page footer .link-right a{
