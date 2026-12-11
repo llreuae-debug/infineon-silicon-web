@@ -313,6 +313,33 @@
     });
   }
 
-  function boot() { [restoreLinks, share, header, earlyFailures, videoTags, tabs, showMore, packageSearch, jumpNav, reveal, tilt3d, interactiveAuditFixes].forEach(function (f) { try { f(); } catch (err) { console.warn('glass:', f.name, err); } }); }
+  /* 3D cursor tilt & specular reflection on footer social buttons + accessibility cleanup. */
+  function footer3dSocial() {
+    var btns = $$('footer.footer-container .link-right a');
+    if (!btns.length) return;
+    btns.forEach(function (btn) {
+      if (btn.getAttribute('aria-hidden') === 'true' && btn.getAttribute('aria-label')) {
+        btn.removeAttribute('aria-hidden');
+      }
+      if (!matchMedia('(hover:hover)').matches || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+      btn.addEventListener('pointermove', function (e) {
+        var r = btn.getBoundingClientRect();
+        var x = (e.clientX - r.left) / Math.max(1, r.width);
+        var y = (e.clientY - r.top) / Math.max(1, r.height);
+        btn.style.setProperty('--frx', ((0.5 - y) * 18).toFixed(1) + 'deg');
+        btn.style.setProperty('--fry', ((x - 0.5) * 18).toFixed(1) + 'deg');
+        btn.style.setProperty('--fx', (x * 100).toFixed(1) + '%');
+        btn.style.setProperty('--fy', (y * 100).toFixed(1) + '%');
+      });
+      btn.addEventListener('pointerleave', function () {
+        btn.style.removeProperty('--frx');
+        btn.style.removeProperty('--fry');
+        btn.style.removeProperty('--fx');
+        btn.style.removeProperty('--fy');
+      });
+    });
+  }
+
+  function boot() { [restoreLinks, share, header, earlyFailures, videoTags, tabs, showMore, packageSearch, jumpNav, reveal, tilt3d, interactiveAuditFixes, footer3dSocial].forEach(function (f) { try { f(); } catch (err) { console.warn('glass:', f.name, err); } }); }
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', boot) : boot();
 })();

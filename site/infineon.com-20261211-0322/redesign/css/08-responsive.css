@@ -99,7 +99,6 @@ html,body.page{max-width:100% !important;overflow-x:clip !important}
   .page .marketingtabcards-component .iconcollection-row a{padding:16px 8px !important;min-height:118px}
   .page .offRampcareer-comp .wrapper{width:calc(100% - 20px) !important;padding:28px 16px !important}
   .page .supportofframp-comp{width:calc(100% - 20px);padding:26px 16px !important}
-  .page footer nav.nav-list{grid-template-columns:1fr !important;gap:28px}
 }
 
 /* ---------- Mobile Large (480px - 767px) ---------- */
