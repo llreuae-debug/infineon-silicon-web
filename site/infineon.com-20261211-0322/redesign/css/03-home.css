@@ -32,10 +32,10 @@
 .homepage .herobanner .g-particle-stage{
   position:absolute;
   inset:0;
-  z-index:0;
+  z-index:1;
   pointer-events:none;
   overflow:hidden;
-  background:radial-gradient(ellipse 75% 65% at 64% 46%,#141414 0%,#050505 72%);
+  background:none;
 }
 .homepage .herobanner .g-particle-stage canvas{
   display:block;
@@ -52,17 +52,15 @@
   pointer-events:none;
 }
 
-/* Subtle charcoal gradient vignette + reduced-motion/WebGL fallback */
+/* Subtle charcoal gradient backdrop behind particles */
 .homepage .herobanner.add-gaps::before{
   content:"";
   position:absolute;
   inset:0;
-  z-index:1;
+  z-index:0;
   pointer-events:none;
   background:
-    radial-gradient(ellipse 70% 60% at 66% 48%,transparent 0%,rgba(5,5,5,.45) 68%,rgba(5,5,5,.88) 100%),
-    linear-gradient(90deg,rgba(5,5,5,.88) 0%,rgba(5,5,5,.48) 42%,transparent 75%),
-    linear-gradient(0deg,rgba(5,5,5,.92) 0%,transparent 22%);
+    radial-gradient(ellipse 72% 62% at 64% 48%,#161616 0%,#080808 55%,#050505 100%);
 }
 .homepage .herobanner.add-gaps.g-particle-fallback::after{
   content:"";
@@ -187,7 +185,7 @@
   border-color:#e5e5e5;
   box-shadow:0 14px 34px -8px rgba(255,255,255,.32);
 }
-.homepage .herobanner .gap a{
+.homepage .herobanner .gap a:not(.icon){
   color:#050505 !important;
   font-family:var(--g-font) !important;
   font-weight:600 !important;

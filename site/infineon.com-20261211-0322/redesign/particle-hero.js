@@ -5,7 +5,7 @@
 (function () {
   'use strict';
 
-  var THREE_CDN = 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js';
+  var THREE_CDN = '/redesign/three.min.js';
 
   function initMagneticCTA(hero) {
     if (!matchMedia('(hover:hover)').matches || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
@@ -66,7 +66,7 @@
     });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
     renderer.setSize(w, h);
-    renderer.setClearColor(0x050505, 1);
+    renderer.setClearColor(0x000000, 0);
     canvasWrap.appendChild(renderer.domElement);
 
     var scene = new THREE.Scene();
@@ -165,7 +165,7 @@
       posChip[i3 + 2] = tz2;
 
       aPhase[i] = Math.random() * Math.PI * 2;
-      aSize[i]  = 0.7 + Math.pow(Math.random(), 2.2) * 2.4;
+      aSize[i]  = 1.2 + Math.pow(Math.random(), 1.8) * 3.0;
       aSignal[i] = sig;
       aLayer[i] = Math.random();
     }
@@ -283,7 +283,7 @@
       '  gl_PointSize = aSize * depthScale * uPixelRatio * (1.0 + vSignalGlow * 0.65 + mInfluence * 0.35);',
       '',
       '  float scrollFade = clamp(1.0 - uScroll * 1.15, 0.0, 1.0);',
-      '  vAlpha = introFade * scrollFade * (0.28 + 0.55 * aLayer + vSignalGlow * 0.45 + mInfluence * 0.25);',
+      '  vAlpha = introFade * scrollFade * (0.42 + 0.55 * aLayer + vSignalGlow * 0.55 + mInfluence * 0.25);',
       '  vLayer = aLayer;',
       '}'
     ].join('\n');
