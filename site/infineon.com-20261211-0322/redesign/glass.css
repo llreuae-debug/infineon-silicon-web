@@ -770,8 +770,6 @@ body.page::before{
   width:100%;
   overflow:hidden;
   padding:8px 0 14px;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 3.5%,#000 96.5%,transparent 100%);
-  mask-image:linear-gradient(90deg,transparent 0%,#000 3.5%,#000 96.5%,transparent 100%);
 }
 .homepage .g-marquee-track{
   display:flex;
@@ -2114,7 +2112,25 @@ body.page::before{
 html,body.page{max-width:100% !important;overflow-x:clip !important}
 .page .row{--bs-gutter-x:20px;margin-left:0 !important;margin-right:0 !important}
 .page .aem-Grid,.page .aem-GridColumn{max-width:100% !important;box-sizing:border-box}
-.page .ifx-fixed,.page .container,.page .container-fluid{max-width:min(1288px,100%) !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box}
+.page .ifx-fixed:not(:has(.herobanner)):not(:has(.cmp-productcarousel)),
+.page .container:not(:has(.herobanner)):not(:has(.cmp-productcarousel)),
+.page .container-fluid:not(:has(.herobanner)):not(:has(.cmp-productcarousel)){
+  max-width:min(1288px,100%) !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  box-sizing:border-box;
+}
+.homepage .ifx-fixed:has(.herobanner,.cmp-productcarousel),
+.homepage .container:has(.herobanner,.cmp-productcarousel),
+.homepage .container-fluid:has(.herobanner,.cmp-productcarousel),
+.homepage .ifxcontainer:has(.herobanner,.cmp-productcarousel){
+  max-width:none !important;
+  width:100% !important;
+  margin-left:0 !important;
+  margin-right:0 !important;
+  padding-left:0 !important;
+  padding-right:0 !important;
+}
 .page main img,.page main svg,.page main video,.page main iframe{max-width:100%}
 .page .ifx_product_table_component,.page .comparefamilies-component{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 
@@ -2219,7 +2235,8 @@ html,body.page{max-width:100% !important;overflow-x:clip !important}
 
 /* ---------- Full HD & Ultra-wide (1600px - 2560px) ---------- */
 @media(min-width:1600px){
-  .page .ifx-fixed,.page .browse-category,.page .productoverview-component>.row,
+  .page .ifx-fixed:not(:has(.herobanner)):not(:has(.cmp-productcarousel)),
+  .page .browse-category,.page .productoverview-component>.row,
   .page .product-hero-container,.page .supportofframp-comp,.page .offRampcareer-comp .wrapper,
   .page .packageCat-container,.product-table .producttable,.product-table .ifx_product_table_component,
   .homepage .marketingeventscarousel,.homepage .marketingtabcards-component,
