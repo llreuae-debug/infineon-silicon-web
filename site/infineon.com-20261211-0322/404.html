@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found | Infineon Technologies</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="stylesheet" href="/redesign/glass.css">
+  <style>
+    body.page {
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      background: #050505 !important;
+      color: #ffffff;
+      padding: 24px;
+    }
+    .nf-card {
+      max-width: 560px;
+      width: 100%;
+      padding: clamp(32px, 5vw, 56px);
+      border-radius: 20px;
+      background: radial-gradient(circle at 80% 10%, rgba(255,255,255,.06), transparent 60%), #0c0c0c;
+      border: 1px solid rgba(255,255,255,.12);
+      text-align: left;
+    }
+    .nf-code {
+      font-family: var(--g-mono);
+      font-size: 12px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #a3a3a3;
+      margin: 0 0 14px;
+    }
+    .nf-title {
+      font-family: var(--g-font);
+      font-size: clamp(30px, 4vw, 44px);
+      font-weight: 300;
+      letter-spacing: -.03em;
+      line-height: 1.1;
+      margin: 0 0 16px;
+      color: #ffffff !important;
+    }
+    .nf-desc {
+      color: #a3a3a3;
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 0 0 28px;
+    }
+    .nf-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .nf-btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      padding: 0 24px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: #050505;
+      font-family: var(--g-font);
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+      transition: background .2s;
+    }
+    .nf-btn:hover { background: #e5e5e5; }
+    .nf-btn-sec {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid rgba(255,255,255,.22);
+    }
+    .nf-btn-sec:hover { background: rgba(255,255,255,.08); }
+  </style>
+<!--glass-redesign--><link rel="stylesheet" href="/redesign/glass.css"><script src="/redesign/glass.js" defer></script></head>
+<body class="page">
+  <main class="nf-card">
+    <p class="nf-code">Error 404 — Route Not Found</p>
+    <h1 class="nf-title">This page could not be located.</h1>
+    <p class="nf-desc">The requested semiconductor resource or page is not available at this address. Return to the homepage or browse our product and package catalogs.</p>
+    <div class="nf-actions">
+      <a class="nf-btn" href="/">Back to Homepage</a>
+      <a class="nf-btn nf-btn-sec" href="/products/power/">Power Products</a>
+      <a class="nf-btn nf-btn-sec" href="/package-overview/">Package Overview</a>
+    </div>
+  </main>
+</body>
+</html>

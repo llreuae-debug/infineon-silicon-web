@@ -184,6 +184,12 @@
     });
     $$('a[href*="//newweb-author.infineon.com/"][href$="/benefits.html"]').forEach(function (a) { a.href = 'https://www.infineon.com/benefits'; });
     $$('a[href^="https://www.newweb.infineon.com/"]').forEach(function (a) { a.href = 'https://www.infineon.com/myinfineon-benefits'; });
+    $$('a[data-attr-href=""]:not([href]),a.link-hover:not([href]):not([data-attr-href])').forEach(function (a) {
+      if (!a.textContent.trim()) { a.setAttribute('aria-hidden', 'true'); a.tabIndex = -1; }
+    });
+    $$('a[href="#bannerSection"][role="button"]').forEach(function (a) {
+      a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); a.click(); } });
+    });
   }
 
   /* Share menu: the captured addresses are relative, which no social site accepts. */
