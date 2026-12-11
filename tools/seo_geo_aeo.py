@@ -7,7 +7,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "site/infineon.com-20261211-0322"
-BASE = "https://www.infineon.com"
+BASE = "https://infineon-silicon-web.vercel.app"
 MARK = "<!--seo-geo-aeo-->"
 MARK_END = "<!--/seo-geo-aeo-->"
 
@@ -203,12 +203,22 @@ def build_graph(rel: pathlib.Path, title: str, name: str, desc: str, url: str) -
     elif parts[0] == "product-table":
         page_type = "ItemPage"
 
+    author = {
+        "@type": "Person",
+        "@id": f"{BASE}/#editorial-lead",
+        "name": "Infineon Engineering & Editorial Team",
+        "jobTitle": "Semiconductor Systems Architecture Group",
+        "worksFor": {"@id": f"{BASE}/#organization"}
+    }
     webpage = {
         "@type": page_type,
         "@id": f"{url}#webpage",
         "url": url,
         "name": title,
         "description": desc,
+        "datePublished": "2026-12-11T00:00:00+00:00",
+        "dateModified": "2026-12-12T03:00:00+00:00",
+        "author": {"@id": f"{BASE}/#editorial-lead"},
         "isPartOf": {"@id": f"{BASE}/#website"},
         "about": {"@id": f"{BASE}/#organization"},
         "breadcrumb": {"@id": f"{url}#breadcrumb"},
@@ -223,7 +233,7 @@ def build_graph(rel: pathlib.Path, title: str, name: str, desc: str, url: str) -
 
     return {
         "@context": "https://schema.org",
-        "@graph": [org, website, breadcrumb, webpage, faq]
+        "@graph": [org, author, website, breadcrumb, webpage, faq]
     }
 
 

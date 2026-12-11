@@ -25,5 +25,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://www.infineon.com/sitemap.xml
-# AI / LLM Index: https://www.infineon.com/llms.txt
+Sitemap: https://infineon-silicon-web.vercel.app/sitemap.xml
+# AI / LLM Index: https://infineon-silicon-web.vercel.app/llms.txt
