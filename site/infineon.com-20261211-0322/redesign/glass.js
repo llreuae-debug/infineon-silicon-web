@@ -251,6 +251,68 @@
     addEventListener('load', function () { setTimeout(function () { $$(sel).forEach(bind); }, 500); });
   }
 
-  function boot() { [restoreLinks, share, header, earlyFailures, videoTags, tabs, showMore, packageSearch, jumpNav, reveal, tilt3d].forEach(function (f) { try { f(); } catch (err) { console.warn('glass:', f.name, err); } }); }
+  /* Ensure mobile menu, search, dropdown Escape, and horizontal tabs work reliably. */
+  function interactiveAuditFixes() {
+    var toggler = document.querySelector('header .navbar-toggler');
+    var navCollapse = document.getElementById('navbarSupportedContent');
+    if (toggler && navCollapse) {
+      toggler.addEventListener('click', function () {
+        setTimeout(function () {
+          var isOpen = navCollapse.classList.contains('show');
+          if (!navCollapse.classList.contains('collapsing')) {
+            toggler.setAttribute('aria-expanded', String(isOpen));
+          }
+        }, 50);
+      });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      $$('header .secondary-navigation-submenu').forEach(function (m) { m.style.display = 'none'; });
+      $$('header .dropdown-menu.show,header .dropdown-toggle.show').forEach(function (d) { d.classList.remove('show'); });
+      if (navCollapse && navCollapse.classList.contains('show') && toggler) {
+        navCollapse.classList.remove('show');
+        toggler.setAttribute('aria-expanded', 'false');
+        toggler.focus();
+      }
+    });
+
+    $$('.main-searchHeader-search input').forEach(function (inp) {
+      var submitSearch = function () {
+        var q = inp.value.trim();
+        if (!q) {
+          inp.setAttribute('aria-invalid', 'true');
+          inp.placeholder = 'Enter keyword or part number...';
+          inp.focus();
+          return;
+        }
+        inp.removeAttribute('aria-invalid');
+        location.href = 'https://www.infineon.com/cms/en/search.html#q=' + encodeURIComponent(q);
+      };
+      inp.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') { e.preventDefault(); submitSearch(); }
+      });
+      var icon = inp.parentNode && inp.parentNode.querySelector('.icon,button');
+      if (icon) {
+        icon.style.cursor = 'pointer';
+        icon.addEventListener('click', submitSearch);
+      }
+    });
+
+    $$('.marketingeventscarousel .js-tab-buttons,.marketingtabcards-component .nav-tabs').forEach(function (bar) {
+      var items = $$('.nav-link-function,.nav-link', bar);
+      items.forEach(function (el, idx) {
+        el.addEventListener('keydown', function (e) {
+          var d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+          if (!d) return;
+          e.preventDefault();
+          var next = items[(idx + d + items.length) % items.length];
+          if (next) { next.focus(); next.click(); }
+        });
+      });
+    });
+  }
+
+  function boot() { [restoreLinks, share, header, earlyFailures, videoTags, tabs, showMore, packageSearch, jumpNav, reveal, tilt3d, interactiveAuditFixes].forEach(function (f) { try { f(); } catch (err) { console.warn('glass:', f.name, err); } }); }
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', boot) : boot();
 })();

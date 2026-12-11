@@ -21,6 +21,8 @@ REL_RE = re.compile(r'\brel\s*=\s*(["\'])(.*?)\1', re.I | re.S)
 # 6. <img> missing alt attribute
 IMG_TAG_RE = re.compile(r'<img\b([^>]*)>', re.I | re.S)
 TITLE_ATTR_RE = re.compile(r'\btitle\s*=\s*(["\'])(.*?)\1', re.I | re.S)
+# 7. Viewport meta blocking zoom (maximum-scale=1)
+VP_RE = re.compile(r'<meta\s+name=(["\'])viewport\1\s+content=(["\'])[^"\']*maximum-scale=1[^"\']*\2\s*/?>', re.I)
 
 
 def fix_a_tag(m: re.Match) -> str:
@@ -91,10 +93,13 @@ def main():
             counts["noopener"] += 1
             txt = new_txt
 
-        new_txt = IMG_TAG_RE.sub(fix_img_tag, txt)
+        new_txt = IMG_TAG.sub(fix_img_tag, txt) if "IMG_TAG" in globals() else IMG_TAG_RE.sub(fix_img_tag, txt)
         if new_txt != txt:
             counts["img_alt"] += 1
             txt = new_txt
+
+        txt, n = VP_RE.subn('<meta name="viewport" content="width=device-width, initial-scale=1.0"/>', txt)
+        counts["viewport"] = counts.get("viewport", 0) + n
 
         if txt != raw:
             p.write_text(txt)
