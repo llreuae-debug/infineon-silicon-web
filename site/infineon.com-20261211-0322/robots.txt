@@ -1,0 +1,29 @@
+# Infineon Technologies AG — Robots & AI Crawler Policy
+User-agent: *
+Allow: /
+Disallow: /_mirror/
+Disallow: /_ext/
+Disallow: /etc.clientlibs/
+Disallow: /live/
+
+# GEO: Generative Engine Optimization Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.infineon.com/sitemap.xml
+# AI / LLM Index: https://www.infineon.com/llms.txt

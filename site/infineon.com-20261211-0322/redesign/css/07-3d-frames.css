@@ -1,0 +1,203 @@
+/* ---------- 3D Spatial Frames & Infinity Studio Backgrounds ---------- */
+
+/* Infinity-sweep studio stage for product & package cutouts */
+.page .cmp-productcarousel__image-wrapper,
+.page .packageCat-container .img-container{
+  position:relative !important;
+  perspective:900px;
+  transform-style:preserve-3d;
+  border-radius:14px !important;
+  border:1px solid rgba(7,23,24,.12) !important;
+  background:
+    radial-gradient(ellipse 85% 65% at 50% 38%,rgba(255,255,255,.98) 0%,rgba(232,243,243,.92) 55%,rgba(202,224,224,.95) 100%),
+    linear-gradient(180deg,#f7fbfb 0%,#dceaea 100%) !important;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.95) inset,
+    0 -14px 28px -14px rgba(10,130,118,.18) inset,
+    0 16px 32px -16px rgba(4,14,15,.22),
+    0 4px 10px -4px rgba(4,14,15,.08) !important;
+  overflow:hidden;
+  transition:transform .45s var(--g-ease),box-shadow .45s var(--g-ease),border-color .3s;
+}
+
+/* Concentric infinity-mirror rings inside light studio stages */
+.page .cmp-productcarousel__image-wrapper::before,
+.page .packageCat-container .img-container::before{
+  content:"";
+  position:absolute;
+  inset:-20%;
+  z-index:0;
+  pointer-events:none;
+  background:
+    repeating-radial-gradient(circle at 50% 48%,
+      transparent 0 26px,
+      rgba(10,130,118,.06) 27px,
+      transparent 28px);
+  mask-image:radial-gradient(circle at 50% 50%,#000 10%,transparent 72%);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 10%,transparent 72%);
+  transform:translateZ(-18px) scale(1.04);
+  transition:transform .6s var(--g-ease);
+}
+
+/* Specular 3D glass sheen */
+.page .cmp-productcarousel__image-wrapper::after,
+.page .packageCat-container .img-container::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:2;
+  pointer-events:none;
+  border-radius:inherit;
+  background:radial-gradient(circle 220px at var(--mx,50%) var(--my,30%),rgba(255,255,255,.55),transparent 70%);
+  border:1px solid rgba(255,255,255,.65);
+  opacity:.55;
+  transition:opacity .35s;
+}
+
+.page .cmp-productcarousel__image,
+.page .packageCat-container .img-container img{
+  position:relative;
+  z-index:1;
+  transform:translateZ(18px) scale(1);
+  filter:drop-shadow(0 18px 20px rgba(4,14,15,.18));
+  transition:transform .5s var(--g-ease),filter .5s var(--g-ease);
+}
+
+/* Dark Obsidian Infinity-Mirror stage for editorial, event & video pictures */
+.page .marketingeventscarousel .image-container,
+.page .articlecarousel-container .image-container,
+.page .articles-card .card-img,
+.page .teaserrowcards .card-img-top,
+.page [class*="teaserrowcards"] .image-container{
+  position:relative !important;
+  perspective:950px;
+  transform-style:preserve-3d;
+  border-radius:14px !important;
+  border:1px solid rgba(0,210,184,.28) !important;
+  background:
+    radial-gradient(circle at 50% 45%,rgba(0,210,184,.24) 0%,rgba(29,78,216,.16) 42%,#040e0f 88%),
+    #040e0f !important;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.22) inset,
+    0 0 0 1px rgba(4,14,15,.45),
+    0 20px 38px -18px rgba(4,14,15,.45) !important;
+  overflow:hidden;
+  transition:transform .45s var(--g-ease),box-shadow .45s var(--g-ease),border-color .3s;
+}
+
+/* Infinity tunnel rings on dark stages */
+.page .marketingeventscarousel .image-container::before,
+.page .articlecarousel-container .image-container::before,
+.page .articles-card .card-img::before{
+  content:"";
+  position:absolute;
+  inset:-15%;
+  z-index:0;
+  pointer-events:none;
+  background:
+    repeating-radial-gradient(circle at 50% 50%,
+      transparent 0 22px,
+      rgba(0,210,184,.12) 23px,
+      transparent 24px);
+  mask-image:radial-gradient(circle at 50% 50%,#000 15%,transparent 75%);
+  -webkit-mask-image:radial-gradient(circle at 50% 50%,#000 15%,transparent 75%);
+}
+
+/* Specular rim + interactive glare on dark 3D frames */
+.page .marketingeventscarousel .image-container::after,
+.page .articlecarousel-container .image-container::after,
+.page .articles-card .card-img::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:2;
+  pointer-events:none;
+  border-radius:inherit;
+  background:
+    radial-gradient(circle 240px at var(--mx,50%) var(--my,30%),rgba(255,255,255,.22),transparent 65%),
+    linear-gradient(135deg,rgba(255,255,255,.16) 0%,transparent 40%,rgba(0,210,184,.12) 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);
+  opacity:.85;
+  transition:opacity .35s;
+}
+
+.page .marketingeventscarousel .image-container img,
+.page .articlecarousel-container .image-container img,
+.page .articles-card .card-img img{
+  position:relative;
+  z-index:1;
+  transform:translateZ(10px) scale(1.01);
+  transition:transform .55s var(--g-ease);
+}
+
+/* Standalone content & technical images in 3D frames */
+.page .cmp-text img,
+.page .tab-pane img{
+  border-radius:14px !important;
+  border:1px solid rgba(7,23,24,.12);
+  background:radial-gradient(circle at 50% 35%,#ffffff,#e8f0f0);
+  padding:6px;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,.9) inset,
+    0 18px 36px -18px rgba(4,14,15,.28),
+    0 4px 10px -4px rgba(4,14,15,.08);
+  transition:transform .4s var(--g-ease),box-shadow .4s var(--g-ease);
+}
+@media(hover:hover){
+  .page .cmp-text img:hover,.page .tab-pane img:hover{
+    transform:perspective(800px) rotateX(2deg) rotateY(-2deg) translateY(-3px);
+    box-shadow:0 26px 46px -18px rgba(4,14,15,.34);
+  }
+}
+
+/* Infinity-depth aura on Product Hero & Homepage Hero visuals */
+.page .product-hero-container::after{
+  content:"";
+  position:absolute;
+  right:-8%;
+  top:-25%;
+  width:72%;
+  height:150%;
+  z-index:-2;
+  pointer-events:none;
+  background:
+    repeating-radial-gradient(circle at 68% 50%,
+      transparent 0 38px,
+      rgba(0,210,184,.1) 39px,
+      transparent 40px);
+  mask-image:radial-gradient(circle at 68% 50%,#000 10%,transparent 68%);
+  -webkit-mask-image:radial-gradient(circle at 68% 50%,#000 10%,transparent 68%);
+}
+
+/* Interactive 3D tilt driven by --rx / --ry custom properties */
+@media(hover:hover){
+  .page .g-3d-frame{
+    will-change:transform;
+    transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  }
+  .page .cmp-productcarousel__card:hover .cmp-productcarousel__image-wrapper,
+  .page .packageCat-container li.group:hover .img-container,
+  .page .marketingeventscarousel a.card:hover .image-container,
+  .page .articlecarousel-container .card:hover .image-container,
+  .page .articles-card .card:hover .card-img{
+    border-color:rgba(0,210,184,.55) !important;
+    box-shadow:
+      0 1px 0 rgba(255,255,255,.35) inset,
+      0 26px 48px -18px rgba(4,14,15,.38),
+      0 0 28px -8px rgba(0,210,184,.35) !important;
+  }
+  .page .cmp-productcarousel__card:hover .cmp-productcarousel__image,
+  .page .packageCat-container li.group:hover .img-container img{
+    transform:translateZ(26px) scale(1.06);
+    filter:drop-shadow(0 24px 26px rgba(4,14,15,.26));
+  }
+  .page .marketingeventscarousel a.card:hover .image-container img,
+  .page .articlecarousel-container .card:hover .image-container img,
+  .page .articles-card .card:hover .card-img img{
+    transform:translateZ(18px) scale(1.06);
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  .page .g-3d-frame{transform:none !important}
+}

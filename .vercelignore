@@ -3,3 +3,4 @@ site/*/_mirror
 site/*/AI-PROMPT.txt
 site/*/serve.py
 site/*/open-site.*
+*.zip
